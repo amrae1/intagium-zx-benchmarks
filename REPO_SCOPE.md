@@ -10,7 +10,7 @@ It is intentionally limited.
 - repeated-run results
 - methodology notes
 - interpretation notes
-- public-facing product framing for the benchmarked scope
+- scope and positioning notes for the benchmarked workloads
 
 ## Excluded
 

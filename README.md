@@ -5,6 +5,13 @@ Public benchmark repository for **INTAGIUM-ZX**, a segmentation-mask storage and
 This repository is **benchmark-only**.
 It does **not** include the private INTAGIUM-ZX engine source code.
 
+## What INTAGIUM-ZX is not
+
+- not a general image codec
+- not an annotation platform
+- not a segmentation model
+- not a universal PNG replacement
+
 ## What is public here
 
 - benchmark tables and summaries
@@ -44,9 +51,10 @@ The benchmarked scope is:
 
 ## Key takeaway
 
-- lower class counts generally help INTAGIUM-ZX more
-- higher-class raw datasets can still show gains, but the gains are more moderate
-- the strongest current public benchmark is the repeated **VOC2012 raw** result
+- the strongest current public evidence is the repeated **VOC2012 raw** benchmark
+- lower-class masks currently show stronger gains
+- higher-class raw masks can still show real gains, but the margins are more moderate
+- PNG mask storage remains the primary public baseline in this repository
 
 ## Short description
 
@@ -73,6 +81,8 @@ See:
 See [`BINARY_ACCESS.md`](./BINARY_ACCESS.md).
 
 ## Contact / access
+
+If you want to evaluate INTAGIUM-ZX on your own segmentation-mask or label-map data, use the contact details below to request private evaluation access.
 
 - company: **INTAGIUM**
 - product: **INTAGIUM-ZX**

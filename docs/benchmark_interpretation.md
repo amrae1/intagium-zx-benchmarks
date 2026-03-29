@@ -39,3 +39,5 @@ Examples:
 
 These results apply to the tested segmentation-mask and label-map workloads documented in this repository.
 They should not be interpreted as evidence that INTAGIUM-ZX is better than PNG for all images or all computer-vision data formats.
+
+Archive or container tools such as ZIP, `tar.gz`, or 7z can be useful secondary comparison points, but PNG remains the primary public baseline in this repository because the benchmarked question is about common mask-file storage.

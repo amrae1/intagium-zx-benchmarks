@@ -1,6 +1,7 @@
 # Binary Access
 
-This repository does not include the proprietary INTAGIUM-ZX engine.
+This repository publishes public benchmark evidence and request-access guidance.
+It does not include the proprietary INTAGIUM-ZX engine.
 
 ## What is public
 
@@ -41,6 +42,12 @@ This repository does not include the proprietary INTAGIUM-ZX engine.
 ## Access scope
 
 Private access is evaluation-only and does not include public source access.
+
+When requesting access, it helps to mention:
+
+- your platform or environment
+- whether you prefer a CLI package or Docker image
+- the kind of segmentation-mask or label-map data you want to evaluate
 
 ## Contact details
 

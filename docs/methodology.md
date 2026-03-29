@@ -8,6 +8,14 @@ Measure INTAGIUM-ZX against PNG on segmentation-mask style data.
 
 - masks stored individually as PNG files in a folder
 
+PNG mask storage is the primary public baseline in this repository because it is a common way to store segmentation masks and label maps as individual files.
+
+## Secondary comparison points
+
+General archive or container tools such as ZIP, `tar.gz`, or 7z are relevant secondary comparison points for future work, but they are not the primary baseline in this repository.
+
+The main public question here is how INTAGIUM-ZX compares against individually stored PNG masks on the tested segmentation-mask workloads.
+
 ## INTAGIUM-ZX bundle workflow
 
 - define a fixed class schema
@@ -77,3 +85,5 @@ A benchmark is stronger public evidence when:
 - it is raw or close to raw
 - the result repeats consistently
 - the scope is stated honestly
+
+Archive-tool comparisons can add useful context later, but they should be treated as secondary evidence relative to the PNG baseline documented here.
