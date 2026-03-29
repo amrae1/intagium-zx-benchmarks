@@ -1,0 +1,5 @@
+benchmark,data_type,classes_count,class_schema,mode,saving_percent,read_speedup_mean,read_speedup_stddev,repeated_runs,stability,notes
+VOC2012 raw,raw segmentation masks,22,"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,255",8-bit,21.91,1.156,0.020,5,repeated stable,most credible current public benchmark
+Oxford-IIIT Pet raw trimaps,raw trimaps,3,"1,2,3",2-bit,32.80,1.637,0.384,5,repeated noisier,strong low-class benchmark
+CamVid grouped,grouped real benchmark,12,"grouped labels",4-bit,33.56,2.601,,1,single run,grouped labels not raw untouched
+Synthetic structured masks,synthetic masks,9,"synthetic structured schema",4-bit,44.12,2.671,,1,exploratory,not a real-world final reference
